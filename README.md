@@ -2,14 +2,6 @@
 
 A modern weather application that displays current weather and 5-day forecast for any city.
 
-# Deployed Project Link
-
-- Frontend
-  https://afford-gamma.vercel.app
-
-- Backend
-  https://afforbackend.onrender.com
-
 ## Features
 
 - Real-time weather data
