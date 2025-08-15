@@ -19,7 +19,7 @@ export default function Home() {
         </p>
       </div>
       <SearchBar />
-      <p className="mt-8 text-slate-500">Made with ❤️ By Gravit</p>
+      <p className="mt-8 text-slate-500">Made with ❤️ By Shubham</p>
     </div>
   );
 }
